@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: rgb(2, 238, 238);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  text-align: center;
+  width: 300px;
+  background-color: transparent;
+}
+
+.form-box {
+  background: transparent;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+h2 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+input {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.signup-btn {
+  background-color: #6d48ff;
+  color: white;
+  border: none;
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+
+.login-link a {
+  color: #5a3ac7;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: rgb(113, 228, 228);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background: #111;
+  padding: 40px 30px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+  color: white;
+}
+
+.login-box h2 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.login-box p {
+  font-size: 14px;
+  color: #bbb;
+  margin-bottom: 25px;
+}
+
+input {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  background: transparent;
+  border: 1px solid #00c6ff;
+  border-radius: 25px;
+  color: white;
+  text-align: center;
+  outline: none;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+.forgot {
+  display: block;
+  font-size: 13px;
+  color: #aaa;
+  margin-bottom: 20px;
+  text-decoration: none;
+}
+
+button {
+  background-color: transparent;
+  color: #0f0;
+  border: 1px solid #0f0;
+  padding: 10px 30px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #0f0;
+  color: #000;
+}
+
+.social-icons {
+  margin-top: 20px;
+}
+
+.profile-header {
+  background: rgb(177, 188, 188);
+}
+
+.profile-picture {
+  width: 100px;
+  height: 100px;
+  background-color: #f8f9fc;
+  border-radius: 50%;
+}
+body {
+    padding-top: 30px; 
+    background-color: #031323;  
+}
+
+.content {
+    margin-top: 20px; 
+}
